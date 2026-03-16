@@ -1,0 +1,60 @@
+Algoritmo calculadora
+
+
+
+definir num1, num2, resultado como real
+
+Definir opcion como entero
+
+
+
+escribir calculadora
+
+escribir "sumar"
+
+escribir "restar"
+
+escribir "multiplicar"
+
+escribir "dividir"
+
+
+
+escribir "selecciona opcion"
+
+Leer opcion
+
+
+
+escribir "ingrese el primer numero"
+
+leer num1
+
+escribir "ingrese el segundo numero"
+
+Leer num2
+
+
+
+resultado num1 + num2
+
+escribir "resultado"
+
+
+
+resultado num1 / num2
+
+escribir "resultado"
+
+
+
+resultado num1 - num2
+
+escribir "resultado"
+
+
+
+resultado num1 * num2
+
+escribir "resultado"
+
